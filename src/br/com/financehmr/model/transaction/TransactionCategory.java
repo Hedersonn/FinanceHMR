@@ -1,19 +1,19 @@
 package br.com.financehmr.model.transaction;
 
 public enum TransactionCategory {
-    SALARY(1),
-    EXTRA_INCOME(2),
-    ESSENTIAL(3),
-    NON_ESSENTIAL(4),
-    EMERGENCY_FUND(5);
+    SALARY(TransactionType.INCOME),
+    EXTRA_INCOME(TransactionType.INCOME),
+    EMERGENCY_FUND(TransactionType.INCOME),
+    ESSENTIAL(TransactionType.EXPENSE),
+    NON_ESSENTIAL(TransactionType.EXPENSE);
 
-    private int CODE;
+    private final TransactionType type;
 
-    TransactionCategory(int code) {
-        this.CODE = code;
+    TransactionCategory(TransactionType type) {
+        this.type = type;
     }
 
-    public int getCODE(){
-        return CODE;
+    public TransactionType getType(){
+        return type;
     }
 }

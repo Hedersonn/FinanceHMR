@@ -4,7 +4,7 @@ public enum TransactionType {
     INCOME(1),
     EXPENSE(2);
 
-    private int CODE;
+    private final int CODE;
 
     TransactionType(int code) {
         this.CODE = code;

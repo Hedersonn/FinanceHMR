@@ -32,4 +32,12 @@ public class Transaction {
                 ", category=" + category +
                 '}';
     }
+
+    public double getValue() {
+        return value;
+    }
+
+    public TransactionCategory getCategory() {
+        return category;
+    }
 }

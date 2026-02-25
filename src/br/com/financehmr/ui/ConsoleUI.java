@@ -3,12 +3,28 @@ package br.com.financehmr.ui;
 import br.com.financehmr.model.transaction.TransactionCategory;
 import br.com.financehmr.model.transaction.TransactionType;
 
+import javax.naming.directory.BasicAttribute;
 import java.awt.font.TransformAttribute;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Scanner;
 
 public class ConsoleUI {
+    public static TransactionType selectType() {
+        System.out.println("1. Income\n" +
+                "2. Expense");
+        Scanner sc = new Scanner(System.in);
+        int codeType = sc.nextInt();
+
+        switch (codeType) {
+            case 1:
+                return TransactionType.INCOME;
+            case 2:
+                return TransactionType.EXPENSE;
+            default:
+                throw new IllegalStateException("Unexpected value: " + codeType);
+        }
+    }
 
     public static void showCategory(TransactionType t) {
         int i = 1;

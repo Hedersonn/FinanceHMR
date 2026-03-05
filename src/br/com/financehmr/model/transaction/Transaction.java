@@ -23,14 +23,7 @@ public class Transaction {
 
     @Override
     public String toString() {
-        return "Transaction{" +
-                "id=" + id +
-                ", description='" + description + '\'' +
-                ", value=" + value +
-                ", date='" + date + '\'' +
-                ", type=" + type +
-                ", category=" + category +
-                '}';
+        return "(" + id + ") " + type + "/" + category + " | " + description + " | R$" + value + " | " + date;
     }
 
     public double getValue() {
